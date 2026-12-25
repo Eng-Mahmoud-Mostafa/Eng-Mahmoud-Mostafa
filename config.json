@@ -1,0 +1,203 @@
+{
+  "login": "Eng-Mahmoud-Mostafa",
+  "name": [
+    "MAHMOUD",
+    "MOSTAFA"
+  ],
+  "role": "Founder of [Seniors Trip](https://seniors-trip.com), full-stack developer, and second-year Intelligent Systems Engineering student at Helwan National University. I build business systems, online stores and web apps in Arabic and English.",
+  "timeline": [
+    {
+      "sha": "dff6352",
+      "date": "2026-11-27",
+      "name": "zunion",
+      "text": "Arabic order, finance and reporting system"
+    },
+    {
+      "sha": "97f8920",
+      "date": "2026-10-11",
+      "name": "Ahmedshafik",
+      "text": "3D portfolio for a volleyball international"
+    },
+    {
+      "sha": "726878c",
+      "date": "2026-07-09",
+      "name": "aes",
+      "text": "Company website in Arabic and English"
+    },
+    {
+      "sha": "543bc19",
+      "date": "2026-06-17",
+      "name": "onboard",
+      "text": "CRM for a tours company"
+    },
+    {
+      "sha": "4e6e35d",
+      "date": "2026-06-11",
+      "name": "rovanta.io",
+      "text": "AI workflow automation platform"
+    },
+    {
+      "sha": null,
+      "date": "2021-03-14",
+      "name": "joined GitHub",
+      "text": ""
+    }
+  ],
+  "featured": [
+    {
+      "name": "Seniors Trip",
+      "text": "My travel platform for high school graduation trips from Cairo. Classes browse trips, request a quote and pay in installments, while parents follow updates and a live trip map.",
+      "links": {
+        "Live site": "https://seniors-trip.com"
+      }
+    },
+    {
+      "name": "Arabic document assistant",
+      "text": "Answers questions about Arabic PDFs by quoting the matching passage and its page number. Open source, in Python and FastAPI.",
+      "links": {
+        "Code": "https://github.com/Eng-Mahmoud-Mostafa/arabic-document-assistant"
+      }
+    },
+    {
+      "name": "ROUH Egypt",
+      "text": "Shopify store for an Egyptian clothing brand, with product collections, search, a size guide and cash on delivery.",
+      "links": {
+        "Live site": "https://rouhegypt.com"
+      }
+    },
+    {
+      "name": "Rovanta.io",
+      "text": "Visual builder for AI workflows that connects tools and automates repetitive work.",
+      "links": {
+        "Live site": "https://rovanta-io.vercel.app"
+      }
+    },
+    {
+      "name": "Zunion",
+      "text": "Order workflow, customers, finance and reports for an Arabic-speaking team, with role-based access, Excel import and export, and printable order sheets.",
+      "links": {}
+    },
+    {
+      "name": "Onboard Tours CRM",
+      "text": "CRM with email-code sign-in, file storage and an AI support chat.",
+      "links": {}
+    },
+    {
+      "name": "Ahmed Said Shafik",
+      "text": "Cinematic 3D portfolio for an Egyptian international outside hitter, in Arabic and English.",
+      "links": {
+        "Live site": "https://ahmedshafik.vercel.app"
+      }
+    }
+  ],
+  "stack": {
+    "projects": [
+      "zunion",
+      "rovanta",
+      "onboard",
+      "shafik",
+      "rouh"
+    ],
+    "tools": {
+      "TypeScript": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "React": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "PostgreSQL": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "Supabase": [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "Next.js": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "Tailwind CSS": [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "Vite": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "Express": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "Prisma": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "Three.js": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "Shopify": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "study": [
+    "Intelligent Systems",
+    "Engineering",
+    "",
+    "Helwan National",
+    "University",
+    "",
+    "Second year"
+  ],
+  "linkedin": "https://www.linkedin.com/in/mahmoud-foly-",
+  "university": [
+    {
+      "name": "Thermal alarm and cooling fan controller",
+      "text": "Analog circuit that starts a fan and sounds an alarm above a set temperature, with no microcontroller. An LM358 Schmitt trigger drives a MOSFET; the breadboard build matched the Proteus simulation closely (208 mA against 210 mA fan current). Analog Electronics, team of five.",
+      "links": {}
+    },
+    {
+      "name": "Automatic street lighting",
+      "text": "Light sensor and BC547 transistor circuit that turns a lamp on in the dark and off in daylight, calculated, built and tested on a breadboard. Team of five.",
+      "links": {}
+    }
+  ]
+}
