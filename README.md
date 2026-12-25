@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-dark-narrow.svg"><source media="(max-width: 600px)" srcset="assets/activity-light-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="167 contributions in the last year"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-dark-narrow.svg"><source media="(max-width: 600px)" srcset="assets/activity-light-narrow.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="168 contributions in the last year"></picture>
 </p>
 
 <p align="center">
