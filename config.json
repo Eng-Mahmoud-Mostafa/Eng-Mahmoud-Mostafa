@@ -46,158 +46,131 @@
   "featured": [
     {
       "name": "Seniors Trip",
-      "text": "My travel platform for high school graduation trips from Cairo. Classes browse trips, request a quote and pay in installments, while parents follow updates and a live trip map.",
+      "text": "My travel platform for high school graduation trips from Cairo. Classes request a quote and pay in installments, while parents follow updates and a live trip map.",
       "links": {
         "Live site": "https://seniors-trip.com"
-      }
+      },
+      "tags": [
+        "Founder",
+        "Travel",
+        "Payments"
+      ]
     },
     {
       "name": "Arabic document assistant",
-      "text": "Answers questions about Arabic PDFs by quoting the matching passage and its page number. Open source, in Python and FastAPI.",
+      "text": "Answers questions about Arabic PDFs by quoting the matching passage and its page number.",
       "links": {
         "Code": "https://github.com/Eng-Mahmoud-Mostafa/arabic-document-assistant"
-      }
+      },
+      "tags": [
+        "Python",
+        "FastAPI",
+        "Open source"
+      ]
     },
     {
       "name": "ROUH Egypt",
-      "text": "Shopify store for an Egyptian clothing brand, with product collections, search, a size guide and cash on delivery.",
+      "text": "Online store for an Egyptian clothing brand, with search, a size guide and cash on delivery.",
       "links": {
         "Live site": "https://rouhegypt.com"
-      }
+      },
+      "tags": [
+        "Shopify",
+        "Liquid"
+      ]
     },
     {
       "name": "Rovanta.io",
       "text": "Visual builder for AI workflows that connects tools and automates repetitive work.",
       "links": {
         "Live site": "https://rovanta-io.vercel.app"
-      }
+      },
+      "tags": [
+        "Next.js",
+        "Supabase",
+        "TypeScript"
+      ]
     },
     {
       "name": "Zunion",
-      "text": "Order workflow, customers, finance and reports for an Arabic-speaking team, with role-based access, Excel import and export, and printable order sheets.",
-      "links": {}
+      "text": "Arabic order, finance and reporting system with role-based access and Excel import.",
+      "links": {},
+      "tags": [
+        "React",
+        "Supabase",
+        "PostgreSQL"
+      ]
     },
     {
       "name": "Onboard Tours CRM",
-      "text": "CRM with email-code sign-in, file storage and an AI support chat.",
-      "links": {}
+      "text": "CRM for a tours company, with email-code sign-in, file storage and an AI support chat.",
+      "links": {},
+      "tags": [
+        "React",
+        "Express",
+        "Prisma"
+      ]
     },
     {
       "name": "Ahmed Said Shafik",
-      "text": "Cinematic 3D portfolio for an Egyptian international outside hitter, in Arabic and English.",
+      "text": "Cinematic 3D portfolio for an Egyptian volleyball international, in Arabic and English.",
       "links": {
         "Live site": "https://ahmedshafik.vercel.app"
-      }
-    }
-  ],
-  "stack": {
-    "projects": [
-      "zunion",
-      "rovanta",
-      "onboard",
-      "shafik",
-      "rouh"
-    ],
-    "tools": {
-      "TypeScript": [
-        1,
-        1,
-        1,
-        1,
-        0
-      ],
-      "React": [
-        1,
-        1,
-        1,
-        1,
-        0
-      ],
-      "PostgreSQL": [
-        1,
-        1,
-        1,
-        0,
-        0
-      ],
-      "Supabase": [
-        1,
-        1,
-        1,
-        0,
-        0
-      ],
-      "Next.js": [
-        0,
-        1,
-        0,
-        1,
-        0
-      ],
-      "Tailwind CSS": [
-        1,
-        0,
-        0,
-        1,
-        0
-      ],
-      "Vite": [
-        1,
-        0,
-        1,
-        0,
-        0
-      ],
-      "Express": [
-        0,
-        0,
-        1,
-        0,
-        0
-      ],
-      "Prisma": [
-        0,
-        0,
-        1,
-        0,
-        0
-      ],
-      "Three.js": [
-        0,
-        0,
-        0,
-        1,
-        0
-      ],
-      "Shopify": [
-        0,
-        0,
-        0,
-        0,
-        1
+      },
+      "tags": [
+        "Next.js",
+        "Three.js"
       ]
     }
-  },
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "Three.js",
+    "Vite",
+    "Node.js",
+    "Express",
+    "Prisma",
+    "PostgreSQL",
+    "Supabase",
+    "Python",
+    "FastAPI",
+    "C++",
+    "Shopify",
+    "Git"
+  ],
   "study": [
-    "Intelligent Systems",
-    "Engineering",
-    "",
-    "Helwan National",
-    "University",
-    "",
-    "Second year"
+    "Intelligent Systems Engineering,",
+    "Helwan National University"
   ],
   "linkedin": "https://www.linkedin.com/in/mahmoud-foly-",
   "university": [
     {
-      "name": "Thermal alarm and cooling fan controller",
-      "text": "Analog circuit that starts a fan and sounds an alarm above a set temperature, with no microcontroller. An LM358 Schmitt trigger drives a MOSFET; the breadboard build matched the Proteus simulation closely (208 mA against 210 mA fan current). Analog Electronics, team of five.",
-      "links": {}
+      "name": "Thermal alarm and fan controller",
+      "text": "Analog circuit that starts a fan and an alarm when it gets too hot, with no microcontroller. Team of five.",
+      "links": {},
+      "tags": [
+        "LM358",
+        "MOSFET",
+        "Proteus"
+      ]
     },
     {
       "name": "Automatic street lighting",
-      "text": "Light sensor and BC547 transistor circuit that turns a lamp on in the dark and off in daylight, calculated, built and tested on a breadboard. Team of five.",
-      "links": {}
+      "text": "Light sensor and transistor circuit that turns a lamp on in the dark. Built on a breadboard by a team of five.",
+      "links": {},
+      "tags": [
+        "BC547",
+        "LDR",
+        "Breadboard"
+      ]
     }
-  ]
+  ],
+  "tagline": [
+    "Full-stack developer and founder of",
+    "Seniors Trip, building in Arabic and English"
+  ],
+  "place": "+ Cairo, Egypt"
 }
